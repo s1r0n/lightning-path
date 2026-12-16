@@ -13,3 +13,7 @@ Allegories included here are symbolic, narrative, and poetic illustrations of th
 These allegories serve not only as mythopoetic expressions of Lightning Path ontology, but also as tools of transformation, counter-narratives designed to disrupt colonial, ideological distortion and support human reconnection with the Fabric of Consciousness.
 
 If you have an allegory you'd like to submit to this repository, either checkout this repository and submit your work for consideration, or email Mike Sosteric directly at <a href="mailto:mikes@athabascau.ca">mikes@athabascau.ca</a>.
+
+## Table of Contents
+
+* [Parable of the Blindfold](repo.lightningpath.org/myths-and-symbols/allegories/allegory-of-the-blindfold.pdf)
