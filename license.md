@@ -3,8 +3,8 @@ layout: default
 title: License
 nav_exclude: true
 permalink: /license/
+nav_order: 99
 ---
-
 # Lightning Path License 1.0 (LPL-1.0)
 
 **© Lightning Path Press / Avatar.Global**
