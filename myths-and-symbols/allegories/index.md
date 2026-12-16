@@ -16,4 +16,4 @@ If you have an allegory you'd like to submit to this repository, either checkout
 
 ## Table of Contents
 
-* [Parable of the Blindfold](repo.lightningpath.org/myths-and-symbols/allegories/allegory-of-the-blindfold.pdf)
+* [Parable of the Blindfold](https://repo.lightningpath.org/myths-and-symbols/allegories/allegory-of-the-blindfold.pdf)
