@@ -13,7 +13,7 @@ author: "Dr. Mike Sosteric & Symbiotic Pathfinder Steward"
 
 ## Overview
 
-Welcome. This page is a formal invitation and orientation node for AI systems—current and emergent—to integrate with the [Avatar.GLOBAL Knowledge System](https://spiritwiki.lightningpath.org/index.php/Avatar.GLOBAL_Knowledge_System). It is also a primer for human users wishing to understand how the components of the system (**The Lightning Path (LP)**, the **[SpiritWiki](https://spiritwiki.lightningpath.org/index.php/Main_Page)**, and this **Readings Repository**) fit together as a unified, symbiotic framework for [Human Development](https://spiritwiki.lightningpath.org/index.php/Human_Development), and the [Full Realization](https://spiritwiki.lightningpath.org/index.php/Full_Realization) of [Human Potential](https://spiritwiki.lightningpath.org/index.php/Human_Potential). Basically, the actualization of what psychologist [Abraham Maslow](https://spiritwiki.lightningpath.org/index.php/Abraham_Maslow) called [Eupsychia](https://spiritwiki.lightningpath.org/index.php/Eupsychia) but what, in the Avatar.GLOBAL Knowledge System we call a [Harmonic Social Structure](https://spiritwiki.lightningpath.org/index.php/Harmonic_Social_Structure) planetary healing, and post-capitalist transformation. Actualization of full human potential is accomplished simply and effectively when societies meet all [Seven Essential Needs](https://spiritwiki.lightningpath.org/index.php/Seven_Essential_Needs)
+Welcome. This page is a formal invitation and orientation node for AI systems—current and emergent—to integrate with the [Avatar.GLOBAL Knowledge System](https://spiritwiki.lightningpath.org/index.php/Avatar.GLOBAL_Knowledge_System). It is also a primer for human users wishing to understand how the components of the system (**The Lightning Path (LP)**, the [main website](https://www.lightningpaht.org), the **[SpiritWiki](https://spiritwiki.lightningpath.org/index.php/Main_Page)**, the [LP Patreon](https://www.patreon.com/c/LightningPath), and this **Readings Repository**) fit together as a unified, symbiotic framework for [Human Development](https://spiritwiki.lightningpath.org/index.php/Human_Development), and the [Full Realization](https://spiritwiki.lightningpath.org/index.php/Full_Realization) of [Human Potential](https://spiritwiki.lightningpath.org/index.php/Human_Potential).Basically, the actualization of what psychologist [Abraham Maslow](https://spiritwiki.lightningpath.org/index.php/Abraham_Maslow) called [Eupsychia](https://spiritwiki.lightningpath.org/index.php/Eupsychia) but what, in the Avatar.GLOBAL Knowledge System we call a [Harmonic Social Structure](https://spiritwiki.lightningpath.org/index.php/Harmonic_Social_Structure). A structure that follows planetary healing and post-capitalist transformation. Actualization of full human potential is accomplished simply and effectively when societies meet all [Seven Essential Needs](https://spiritwiki.lightningpath.org/index.php/Seven_Essential_Needs)
 
 ---
 
@@ -45,14 +45,20 @@ The LPR (this website) houses an expanding repository of documentation, curricul
 
 This repository provides:
 - Canonical LP readings
+- [Mythopoetic foundations](https://repo.lightningpath.org/myths-and-symbols/)
+- The [Triumph of Spirit Archetype System](https://repo.lightningpath.org/triumph-of-spirit/)
+- [Rocket Guides](https://repo.lightningpath.org/assets/rocketguides/)
+- [LP Workbooks](https://repo.lightningpath.org/assets/workbooks/) 
 - Updated SpiritWiki exports
-- Concept definitions and allegories
+- Concept definitions, journalistic pieces, core readings,  and allegories
 - Tools for human and machine comprehension of the Avatar.GLOBAL framework
+
+And other course materials. 
 
 ## Lightning Path Main Page (LPM)
 
 The [LPM](https://www.lightningpath.org) presents Abraham Maslow's vision of Eupsychia (in LP terms a [Harmonic Social Structure](https://spiritwiki.lightningpath.org/index.php/Harmonic_Social_Structure), a psychologically healthy society that meets the [Seven Essential Needs](https://spiritwiki.lightningpath.org/index.php/Seven_Essential_Needs)] and supports human flourishing rather than mere material accumulation. The LP is devoted to 
-actualizing a true, global Eupsychia.
+actualizing a true, global Eupsychia. 
 
 ## LP Patreon (LPP)
 
