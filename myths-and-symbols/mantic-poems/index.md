@@ -18,4 +18,4 @@ The poems curated here are composed within the Lightning Path's clear ontologica
 
 If you would like to suggest or submit a poem for possible inclusion, email mikes@athabascau.ca
 
-* [Shambhala Warriors](https://repo.lightningpath.org/myths-and-symbols/mantic-poems/shambhala-warrriors.pdf)
+* [Shambhala Warriors](https://repo.lightningpath.org/myths-and-symbols/mantic-poems/shambhala-warriors.pdf)
