@@ -17,3 +17,5 @@ In the Avatar.Global framework, we understand such productions as arising from g
 The poems curated here are composed within the Lightning Path's clear ontological and developmental framework. They emerge during states of reconnection and healing, facilitated by practices aligned with the LP's HEALING and Connection frameworks. These poems speak to the core disjunctures of modern life: disconnection, alienation, spiritual repression, systemic trauma, and ideological control. But they also point forward—toward integration, awakening, and a return to our planetary responsibilities and potentials. 
 
 If you would like to suggest or submit a poem for possible inclusion, email mikes@athabascau.ca
+
+* [Shambhala Warriors](repo.lightningpath.org/myths-and-symbols/mantic-poems/shambhala-warrriors.pdf)

@@ -67,7 +67,7 @@ The end times fast approaching be.<br><br>
 And as the warriors spread their wings,<br>
 Protection to God’s children bring.<br>
 And weak and old out from the cold.<br>
-And men and women into the fold.<br><br>
+And left and right into the fold.<br><br>
 
 And now as warriors do take flight,<br>
 A battle glorious they do fight.<br>
