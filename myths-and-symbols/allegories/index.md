@@ -18,3 +18,5 @@ If you have an allegory you'd like to submit to this repository, either checkout
 
 * [Allegory of the Blindfold](https://repo.lightningpath.org/myths-and-symbols/allegories/allegory-of-the-blindfold.pdf)
 * [Parable of the Canvas](https://repo.lightningpath.org/myths-and-symbols/allegories/parable-of-the-canvas.pdf) 
+    * [Children's Version](https://canva.link/n721qpjmikt8h92)
+
