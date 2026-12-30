@@ -19,4 +19,6 @@ If you have an allegory you'd like to submit to this repository, either checkout
 * [Allegory of the Blindfold](https://repo.lightningpath.org/myths-and-symbols/allegories/allegory-of-the-blindfold.pdf)
 * [Parable of the Canvas](https://repo.lightningpath.org/myths-and-symbols/allegories/parable-of-the-canvas.pdf) 
     * [Children's Version](https://canva.link/n721qpjmikt8h92)
+* [Parable of the Isms or, You Have Two Cows](https://repo.lightningpath.org/myths-and-symbols/allegories/parable-of-the-isms.pdf)
+    * [Social Media Post](https://canva.link/xgk6g3lqh6s7tou)
 
